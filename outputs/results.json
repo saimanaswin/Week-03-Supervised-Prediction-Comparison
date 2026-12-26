@@ -1,0 +1,105 @@
+{
+  "classification": {
+    "dataset": "scikit-learn built-in Wine dataset",
+    "features": [
+      "alcohol",
+      "malic_acid",
+      "ash",
+      "alcalinity_of_ash",
+      "magnesium",
+      "total_phenols",
+      "flavanoids",
+      "nonflavanoid_phenols",
+      "proanthocyanins",
+      "color_intensity",
+      "hue",
+      "od280/od315_of_diluted_wines",
+      "proline"
+    ],
+    "target": "wine cultivar class (0, 1, 2)",
+    "development_rows": 133,
+    "heldout_rows": 45,
+    "validation": [
+      {
+        "model": "KNN (k=5)",
+        "validation_accuracy": 0.9705882352941176
+      },
+      {
+        "model": "Logistic Regression",
+        "validation_accuracy": 0.9705882352941176
+      },
+      {
+        "model": "SVM (RBF)",
+        "validation_accuracy": 0.9705882352941176
+      }
+    ],
+    "selected_model": "KNN (k=5)",
+    "heldout_accuracy": 0.9333333333333333,
+    "heldout_classification_report": {
+      "class_0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "class_1": {
+        "precision": 0.9411764705882353,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.9142857142857143,
+        "support": 18.0
+      },
+      "class_2": {
+        "precision": 0.8461538461538461,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.88,
+        "support": 12.0
+      },
+      "accuracy": 0.9333333333333333,
+      "macro avg": {
+        "precision": 0.9291101055806937,
+        "recall": 0.9351851851851851,
+        "f1-score": 0.9314285714285714,
+        "support": 45.0
+      },
+      "weighted avg": {
+        "precision": 0.9354449472096532,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9337142857142857,
+        "support": 45.0
+      }
+    }
+  },
+  "regression": {
+    "data_provenance": "Self-created synthetic dataset of 20 fictional observations.",
+    "feature": "study_sessions (numeric count)",
+    "target": "numeric_score (continuous numeric value)",
+    "development_rows": 15,
+    "comparison": [
+      {
+        "model": "Dummy mean baseline",
+        "development_MAE": 32.248533333333334,
+        "development_RMSE": 38.23513692926966,
+        "development_R2": 0.0
+      },
+      {
+        "model": "Linear Regression",
+        "development_MAE": 3.979455764654991,
+        "development_RMSE": 4.576025455370905,
+        "development_R2": 0.9856764204736965
+      },
+      {
+        "model": "Polynomial Regression (degree 2)",
+        "development_MAE": 0.5636081241028845,
+        "development_RMSE": 0.6362471213206541,
+        "development_R2": 0.9997230978287772
+      }
+    ],
+    "heldout": {
+      "selected_model": "Polynomial Regression (degree 2)",
+      "heldout_MAE": 0.8907322330963329,
+      "heldout_RMSE": 1.0180617333824358,
+      "heldout_R2": 0.9995203330614122,
+      "heldout_rows": 5
+    }
+  }
+}

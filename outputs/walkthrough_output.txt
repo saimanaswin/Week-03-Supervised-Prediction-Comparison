@@ -1,0 +1,13 @@
+$ python walkthrough/walkthrough_classification.py
+Walkthrough: binary classification
+Actual labels: [0, 1]
+Predicted labels: [0, 1]
+Accuracy: 1.0
+
+$ python walkthrough/walkthrough_regression.py
+Walkthrough: numeric regression
+Feature: x; target: y
+Slope: 2.0
+Intercept: 1.0
+Prediction at x=6: 13.0
+Training MSE: 0.0

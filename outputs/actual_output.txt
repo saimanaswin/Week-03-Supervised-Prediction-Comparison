@@ -1,1 +1,21 @@
+WEEK 3 - SUPERVISED PREDICTION COMPARISON
 
+CLASSIFICATION (Wine dataset)
+Selected model: KNN (k=5)
+Held-out accuracy: 0.9333
+Validation results:
+  KNN (k=5): 0.9706
+  Logistic Regression: 0.9706
+  SVM (RBF): 0.9706
+
+REGRESSION (synthetic 20-row dataset)
+Development comparison:
+  Dummy mean baseline: MAE=32.2485, RMSE=38.2351, R2=0.0000
+  Linear Regression: MAE=3.9795, RMSE=4.5760, R2=0.9857
+  Polynomial Regression (degree 2): MAE=0.5636, RMSE=0.6362, R2=0.9997
+Selected model: Polynomial Regression (degree 2)
+Held-out MAE=0.8907, RMSE=1.0181, R2=0.9995
+
+Observation: polynomial regression can represent curvature in this synthetic target; the dummy model is a baseline that predicts the development-set mean.
+Classification predicts a discrete wine class; regression predicts a numeric score.
+These small teaching experiments do not establish performance in a real deployment.
